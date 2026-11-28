@@ -1,12 +1,42 @@
-# Streak — an on-chain habit streak tracker
+<p align="center">
+  <img src="logo-512.png" alt="Streak logo" width="120">
+</p>
 
-**Streak** is a tiny social game that lives entirely on Gno.land: a
-realm that tracks daily check-in streaks for every user, with a public
-leaderboard rendered straight from the chain. No frontend, no server,
-no database — the realm *is* the app, and gnoweb is its UI.
+<h1 align="center">Streak</h1>
 
-**Live on the Onyx testnet:**
-https://onyx.testnets.gno.land/r/g1hlch3c6amthkydsvlm84yk8vpzs2c7puc22wtk/streak
+<p align="center"><strong>An on-chain habit streak tracker that lives entirely on Gno.land.</strong></p>
+
+<p align="center">
+  <a href="https://onyx.testnets.gno.land/r/g1hlch3c6amthkydsvlm84yk8vpzs2c7puc22wtk/streak">Live realm on gnoweb</a> ·
+  <a href="https://raw.githubusercontent.com/zhonglinyuan827/streak/main/demo.mp4">Demo video (75 s)</a> ·
+  <a href="https://dorahacks.io/build/52223">DoraHacks build page</a>
+</p>
+
+**Streak** is a tiny social game with no frontend, no server and no
+database: a Gno.land realm tracks daily check-in streaks for every
+user, and a public leaderboard is rendered straight from the chain.
+The realm *is* the app, and gnoweb is its UI.
+
+## Why it matters
+
+Habit streaks work because the record is public and the run is at
+stake — but in ordinary apps that record lives in someone else's
+database, where it can be edited, lost, or switched off. Streak moves
+the record on-chain: the streak rules are enforced by the realm
+itself, every check-in is a real transaction, and the leaderboard
+anyone sees is rendered from chain state, not from a server's say-so.
+Miss a day and you lose the run — never the history.
+
+## Facts
+
+| | |
+|---|---|
+| Chain | Gno.land **Onyx** testnet (chain ID `onyx-1`) |
+| Package | `gno.land/p/g1hlch3c6amthkydsvlm84yk8vpzs2c7puc22wtk/streakcalc` |
+| Realm | `gno.land/r/g1hlch3c6amthkydsvlm84yk8vpzs2c7puc22wtk/streak` |
+| Deployer | `g1hlch3c6amthkydsvlm84yk8vpzs2c7puc22wtk` |
+| Tests | 17 passing (7 package + 10 realm), `gno` v1.8.0 |
+| Status | Deployed and verified live on 2026-11-28 |
 
 ## How it works
 
@@ -22,8 +52,7 @@ record:
 | A day (or more) missed | current streak restarts at 1, total +1 |
 
 Your **best streak** and **lifetime check-in count** are kept forever,
-even when the current streak resets. Miss a day and you lose the run,
-not the history.
+even when the current streak resets.
 
 ## Pages (Render)
 
